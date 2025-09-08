@@ -1,0 +1,56 @@
+11:21:30.347 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\grouping.xml"
+11:21:30.974 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\grouping.xml
+
+11:21:37.634 [main] INFO  testCases.TC001_AccountRegristrationTest - ****** Strarting TC001_AccountRegistrationTest ******
+11:21:38.006 [main] INFO  testCases.TC001_AccountRegristrationTest - Clicked on MyAccount link 
+11:21:38.880 [main] INFO  testCases.TC001_AccountRegristrationTest - Clicked on Register Link 
+11:21:38.885 [main] INFO  testCases.TC001_AccountRegristrationTest - Providing custstomer details... 
+11:21:42.013 [main] INFO  testCases.TC001_AccountRegristrationTest - Validating expected message...
+11:21:42.162 [main] INFO  testCases.TC001_AccountRegristrationTest - ****** Finish TC001_AccountRegistrationTest ******
+11:21:50.860 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginTest*******
+11:21:52.879 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginTest*******
+13:06:53.441 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml"
+13:06:54.431 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml
+
+13:07:57.119 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml"
+13:07:57.601 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml
+
+13:10:49.517 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml"
+13:10:50.180 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml
+
+13:14:55.559 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\grouping.xml"
+13:14:56.149 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\grouping.xml
+
+13:20:46.900 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml"
+13:20:47.509 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml
+
+13:20:55.382 [main] INFO  testCases.TC001_AccountRegristrationTest - ****** Strarting TC001_AccountRegistrationTest ******
+13:20:55.582 [main] INFO  testCases.TC001_AccountRegristrationTest - Clicked on MyAccount link 
+13:20:56.387 [main] INFO  testCases.TC001_AccountRegristrationTest - Clicked on Register Link 
+13:20:56.391 [main] INFO  testCases.TC001_AccountRegristrationTest - Providing custstomer details... 
+13:20:59.850 [main] INFO  testCases.TC001_AccountRegristrationTest - Validating expected message...
+13:20:59.915 [main] INFO  testCases.TC001_AccountRegristrationTest - ****** Finish TC001_AccountRegistrationTest ******
+13:21:08.740 [main] INFO  testCases.TC002_LoginTest - **** Starting TC002_LoginTest*******
+13:21:10.893 [main] INFO  testCases.TC002_LoginTest - **** Finished TC002_LoginTest*******
+13:22:15.991 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml"
+13:22:16.911 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml
+
+13:25:56.975 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml"
+13:25:57.488 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml
+
+13:31:17.156 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml"
+13:31:17.921 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\tsafa\OneDrive\Desktop\Java_Learn_Selenium\SeleniumWebDrive\OpencartV121\master.xml
+
+13:31:27.130 [main] INFO  testCases.TC001_AccountRegristrationTest - ****** Strarting TC001_AccountRegistrationTest ******
+13:31:27.415 [main] INFO  testCases.TC001_AccountRegristrationTest - Clicked on MyAccount link 
+13:31:28.314 [main] INFO  testCases.TC001_AccountRegristrationTest - Clicked on Register Link 
+13:31:28.323 [main] INFO  testCases.TC001_AccountRegristrationTest - Providing custstomer details... 
